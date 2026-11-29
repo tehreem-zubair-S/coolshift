@@ -79,3 +79,8 @@ The optimizer is a deterministic, explainable heuristic:
 - Keeps AC/fan recommendations within installed appliance quantities and setpoint limits.
 
 Detailed formulas and assumptions are in `docs/method.md`.
+
+## Authors
+
+Tehreem Zubair 
+Diya Pahooja 
